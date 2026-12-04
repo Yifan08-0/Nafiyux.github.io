@@ -5,7 +5,7 @@
 3. 首页结构在 index.html；外观在 style.css。
 4. board.js 只负责固定钉与孔位对齐；关闭脚本仍可使用页面链接。
 5. About Me 内容在 about.html。
-6. 保留上传的 work1.html 和 week-1.html、week-2.html、week-3.html 的正文；week-4.html、week-5.html、week-6.html 是新增的反思模板。
+6. 保留上传的 work1.html 和week-2.html、week-3.html 的正文；week-4.html、week-5.html、week-6.html 是新增的反思模板。
 7. 没有替你新增反思内容。
 8. Week 8 和 Week 9 的页面是空白反思模板；首页「Weekly Reflections」里可进入 Week 7、8、9。
 9. 在 week 页面添加图片：把图片文件放进 assets 文件夹（例如 assets/week8-chart.png），然后在相应 HTML 正文位置插入：
